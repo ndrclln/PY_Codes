@@ -1,2 +1,2 @@
-# Python Codes
+# Python Codes.
 Python based exercise codes.
