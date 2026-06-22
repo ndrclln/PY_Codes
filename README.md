@@ -1,2 +1,2 @@
 # PY_Codes
-Python based codes.
+Python based exercise codes.
